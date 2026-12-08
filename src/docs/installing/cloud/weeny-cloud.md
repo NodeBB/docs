@@ -4,7 +4,7 @@ Weeny Cloud
 Initiate Deployment
 -------------------
 
-[![Deploy NodeBB on Weeny Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/nodebb)
+[![Deploy NodeBB on Weeny Cloud](../../images/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/nodebb)
 
 The template runs NodeBB and MongoDB on one VM and provides a private HTTPS address.
 
