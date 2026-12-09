@@ -13,6 +13,7 @@ NodeBB does not endorse nor provide maintenance and support for these services. 
 * [Nitrous.IO](./nitrous.md)
 * [Openshift](./openshift.md)
 * [Elestio](./elestio.md)
+* [NodeRings](https://noderings.com/deploy/nodebb) (external)
 * [Weeny Cloud](./weeny-cloud.md)
 * RoseHosting.com
     * [CentOS](https://www.rosehosting.com/blog/how-to-install-nodebb-on-a-centos-7-vps/) (external)
