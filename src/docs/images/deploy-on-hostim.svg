@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="32" viewBox="0 0 160 32">
+  <rect x="0" y="0" width="160" height="32" rx="6" fill="#171717" stroke="#333" stroke-width="1"/>
+  <g transform="translate(12, 8)">
+    <rect x="0" y="0" width="16" height="16" rx="4" fill="#ffffff" />
+    <path d="M5 4V12M11 4V12M5 8H11" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="38" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#ffffff">Deploy on Hostim</text>
+</svg>

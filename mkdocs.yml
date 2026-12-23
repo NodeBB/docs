@@ -48,6 +48,7 @@ nav:
             - 'installing/cloud/openshift.md'
             - 'installing/cloud/elestio.md'
             - 'installing/cloud/weeny-cloud.md'
+            - 'installing/cloud/hostim.md'
     - Configuration:
         - Running NodeBB: 'configuring/running.md'
         - config.json: 'configuring/config.md'
